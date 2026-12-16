@@ -12,6 +12,12 @@ Project UAS Praktikum Pemrograman Berorientasi Objek. Aplikasi console Java tanp
 - Laporan pendapatan, omzet per layanan, dan rekap metode pembayaran.
 - Menu khusus untuk menunjukkan polymorphism.
 
+## Alur bisnis
+
+1. Terima cucian: pilih pelanggan, pilih layanan, isi berat atau jumlah, lalu subtotal dihitung otomatis.
+2. Proses status: Diterima, Sedang Dicuci, Siap Diambil, Selesai. Status tidak bisa melompat atau mundur.
+3. Pembayaran: hanya saat Siap Diambil, bisa tunai atau QRIS. Member mendapat diskon 10%, pelanggan reguler tidak.
+
 ## Struktur
 
 ```
