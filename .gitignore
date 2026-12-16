@@ -1,0 +1,21 @@
+# hasil kompilasi
+bin/
+*.class
+
+# folder kerja dan arsip
+baru/
+*.zip
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# tidak diikutkan ke repo
+Laporan-UAS-LaundryKu.docx
+docs/DOKUMENTASI.md
+docs/BELAJAR-RELASI.md
+build.bat
+run.bat
+Class_Diagram_Laundry.drawio.png
+UAS_3125600008_*
+1. UAS*

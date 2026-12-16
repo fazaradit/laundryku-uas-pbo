@@ -1,0 +1,273 @@
+=== LAUNDRYKU ===
+1. Katalog layanan & pelanggan
+2. Buat order (alur 1: terima cucian)
+3. Proses status (alur 2: produksi)
+4. Pembayaran & struk (alur 3: bayar)
+5. Laporan
+6. Bukti polymorphism
+0. Keluar
+Pilih menu: 1
+
+--- Katalog Layanan ---
+  [L01] Cuci Kering - Rp7.000/kg
+  [L02] Cuci Setrika - Rp10.000/kg
+  [L03] Bed Cover - Rp25.000/pcs
+  [L04] Sepatu - Rp30.000/pcs
+
+--- Pelanggan ---
+  P01  Budi Santoso (Member)
+  P02  Siti Aminah (Reguler)
+
+=== LAUNDRYKU ===
+1. Katalog layanan & pelanggan
+2. Buat order (alur 1: terima cucian)
+3. Proses status (alur 2: produksi)
+4. Pembayaran & struk (alur 3: bayar)
+5. Laporan
+6. Bukti polymorphism
+0. Keluar
+Pilih menu: 2
+
+--- Pilih Pelanggan ---
+1. Budi Santoso (Member)
+2. Siti Aminah (Reguler)
+Nomor pelanggan: 2
+Nota baru: ORD-20261209-002
+
+--- Pilih Layanan ---
+1. [L01] Cuci Kering - Rp7.000/kg
+2. [L02] Cuci Setrika - Rp10.000/kg
+3. [L03] Bed Cover - Rp25.000/pcs
+4. [L04] Sepatu - Rp30.000/pcs
+Nomor layanan: 1
+Jumlah (kg): 3,2
+  + Cuci Kering = Rp24.500
+Tambah item lain? (y/n): y
+
+--- Pilih Layanan ---
+1. [L01] Cuci Kering - Rp7.000/kg
+2. [L02] Cuci Setrika - Rp10.000/kg
+3. [L03] Bed Cover - Rp25.000/pcs
+4. [L04] Sepatu - Rp30.000/pcs
+Nomor layanan: 3
+Jumlah (pcs): 1,2
+  + Bed Cover = Rp50.000
+Tambah item lain? (y/n): n
+  > Pelanggan reguler, tanpa diskon.
+
+==========================================
+NOTA      : ORD-20261209-002
+Pelanggan : Siti Aminah (Reguler)
+Masuk     : 09-12-2026 14:53
+Status    : Diterima
+------------------------------------------
+1. Cuci Kering                       3,2 kg       Rp24.500
+2. Bed Cover                         1,2 pcs      Rp50.000
+------------------------------------------
+Subtotal                                       Rp74.500
+Diskon (Tanpa diskon)                               Rp0
+TOTAL                                          Rp74.500
+Pembayaran: BELUM LUNAS
+==========================================
+
+=== LAUNDRYKU ===
+1. Katalog layanan & pelanggan
+2. Buat order (alur 1: terima cucian)
+3. Proses status (alur 2: produksi)
+4. Pembayaran & struk (alur 3: bayar)
+5. Laporan
+6. Bukti polymorphism
+0. Keluar
+Pilih menu: 3
+
+--- Order Aktif ---
+1. ORD-20261209-001 | Budi Santoso | Sedang Dicuci | Rp31.500
+2. ORD-20261209-002 | Siti Aminah | Diterima | Rp74.500
+Pilih order: 2
+Status sekarang  : Diterima
+Status berikutnya: Sedang Dicuci
+Majukan status? (y/n): y
+Status ORD-20261209-002 sekarang: Sedang Dicuci
+
+=== LAUNDRYKU ===
+1. Katalog layanan & pelanggan
+2. Buat order (alur 1: terima cucian)
+3. Proses status (alur 2: produksi)
+4. Pembayaran & struk (alur 3: bayar)
+5. Laporan
+6. Bukti polymorphism
+0. Keluar
+Pilih menu: 3
+
+--- Order Aktif ---
+1. ORD-20261209-001 | Budi Santoso | Sedang Dicuci | Rp31.500
+2. ORD-20261209-002 | Siti Aminah | Sedang Dicuci | Rp74.500
+Pilih order: 2
+Status sekarang  : Sedang Dicuci
+Status berikutnya: Siap Diambil
+Majukan status? (y/n): y
+Status ORD-20261209-002 sekarang: Siap Diambil
+
+=== LAUNDRYKU ===
+1. Katalog layanan & pelanggan
+2. Buat order (alur 1: terima cucian)
+3. Proses status (alur 2: produksi)
+4. Pembayaran & struk (alur 3: bayar)
+5. Laporan
+6. Bukti polymorphism
+0. Keluar
+Pilih menu: 4
+
+--- Order Belum Lunas ---
+1. ORD-20261209-001 | Sedang Dicuci | Rp31.500
+2. ORD-20261209-002 | Siap Diambil | Rp74.500
+Pilih order: 1
+  ! Status masih Sedang Dicuci. Majukan dulu ke SIAP DIAMBIL lewat menu 3.
+
+=== LAUNDRYKU ===
+1. Katalog layanan & pelanggan
+2. Buat order (alur 1: terima cucian)
+3. Proses status (alur 2: produksi)
+4. Pembayaran & struk (alur 3: bayar)
+5. Laporan
+6. Bukti polymorphism
+0. Keluar
+Pilih menu: 3
+
+--- Order Aktif ---
+1. ORD-20261209-001 | Budi Santoso | Sedang Dicuci | Rp31.500
+2. ORD-20261209-002 | Siti Aminah | Siap Diambil | Rp74.500
+Pilih order: 1
+Status sekarang  : Sedang Dicuci
+Status berikutnya: Siap Diambil
+Majukan status? (y/n): y
+Status ORD-20261209-001 sekarang: Siap Diambil
+
+=== LAUNDRYKU ===
+1. Katalog layanan & pelanggan
+2. Buat order (alur 1: terima cucian)
+3. Proses status (alur 2: produksi)
+4. Pembayaran & struk (alur 3: bayar)
+5. Laporan
+6. Bukti polymorphism
+0. Keluar
+Pilih menu: 4
+
+--- Order Belum Lunas ---
+1. ORD-20261209-001 | Siap Diambil | Rp31.500
+2. ORD-20261209-002 | Siap Diambil | Rp74.500
+Pilih order: 1
+Total tagihan: Rp31.500
+1. Tunai
+2. QRIS
+Metode bayar: 1
+Uang diterima (Rp): 60000
+Pembayaran berhasil via Tunai sebesar Rp31.500.
+Kembalian: Rp28.500
+
+==========================================
+NOTA      : ORD-20261209-001
+Pelanggan : Budi Santoso (Member)
+Masuk     : 09-12-2026 14:53
+Status    : Selesai
+------------------------------------------
+1. Cuci Setrika                      3,5 kg       Rp35.000
+------------------------------------------
+Subtotal                                       Rp35.000
+Diskon (Member 10%)                            -Rp3.500
+TOTAL                                          Rp31.500
+Pembayaran: Tunai - LUNAS
+==========================================
+
+=== LAUNDRYKU ===
+1. Katalog layanan & pelanggan
+2. Buat order (alur 1: terima cucian)
+3. Proses status (alur 2: produksi)
+4. Pembayaran & struk (alur 3: bayar)
+5. Laporan
+6. Bukti polymorphism
+0. Keluar
+Pilih menu: 4
+
+--- Order Belum Lunas ---
+1. ORD-20261209-002 | Siap Diambil | Rp74.500
+Pilih order: 1
+Total tagihan: Rp74.500
+1. Tunai
+2. QRIS
+Metode bayar: 2
+Pembayaran berhasil via QRIS [QR-1796802822743] sebesar Rp74.500.
+
+==========================================
+NOTA      : ORD-20261209-002
+Pelanggan : Siti Aminah (Reguler)
+Masuk     : 09-12-2026 14:53
+Status    : Selesai
+------------------------------------------
+1. Cuci Kering                       3,2 kg       Rp24.500
+2. Bed Cover                         1,2 pcs      Rp50.000
+------------------------------------------
+Subtotal                                       Rp74.500
+Diskon (Tanpa diskon)                               Rp0
+TOTAL                                          Rp74.500
+Pembayaran: QRIS [QR-1796802822743] - LUNAS
+==========================================
+
+=== LAUNDRYKU ===
+1. Katalog layanan & pelanggan
+2. Buat order (alur 1: terima cucian)
+3. Proses status (alur 2: produksi)
+4. Pembayaran & struk (alur 3: bayar)
+5. Laporan
+6. Bukti polymorphism
+0. Keluar
+Pilih menu: 5
+
+=== LAPORAN ===
+Jumlah order   : 2
+Sudah lunas    : 2
+Pendapatan     : Rp106.000
+
+--- Omzet per layanan ---
+Cuci Setrika                   Rp35.000
+Cuci Kering                    Rp24.500
+Bed Cover                      Rp50.000
+
+--- Metode pembayaran ---
+Tunai                     1 order       Rp31.500
+QRIS [QR-1796802822743]   1 order       Rp74.500
+
+=== LAUNDRYKU ===
+1. Katalog layanan & pelanggan
+2. Buat order (alur 1: terima cucian)
+3. Proses status (alur 2: produksi)
+4. Pembayaran & struk (alur 3: bayar)
+5. Laporan
+6. Bukti polymorphism
+0. Keluar
+Pilih menu: 6
+
+Satu variabel bertipe Layanan, satu loop, method hitungBiaya yang sama,
+tetapi hasilnya berbeda karena aturan tiap subclass:
+
+Class            Layanan                 Qty          Biaya
+-------------------------------------------------------------
+LaundryKiloan    Cuci Kering          3,2 kg       Rp24.500
+LaundryKiloan    Cuci Setrika         3,2 kg       Rp35.000
+LaundrySatuan    Bed Cover           3,2 pcs      Rp100.000
+LaundrySatuan    Sepatu              3,2 pcs      Rp120.000
+-------------------------------------------------------------
+Kiloan: berat dibulatkan ke atas per 0,5 kg.
+Satuan: jumlah dibulatkan ke atas ke bilangan bulat.
+
+=== LAUNDRYKU ===
+1. Katalog layanan & pelanggan
+2. Buat order (alur 1: terima cucian)
+3. Proses status (alur 2: produksi)
+4. Pembayaran & struk (alur 3: bayar)
+5. Laporan
+6. Bukti polymorphism
+0. Keluar
+Pilih menu: 0
+
+Terima kasih. Program selesai.
